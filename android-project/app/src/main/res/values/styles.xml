@@ -1,9 +1,0 @@
-<resources>
-    <style name="Theme.HostelPass" parent="Theme.MaterialComponents.Light.NoActionBar">
-        <item name="colorPrimary">@color/primary_burgundy</item>
-        <item name="colorPrimaryDark">@color/status_bar_color</item>
-        <item name="colorAccent">@color/accent_amber</item>
-        <item name="android:statusBarColor">@color/status_bar_color</item>
-        <item name="android:windowBackground">@color/background_light</item>
-    </style>
-</resources>
