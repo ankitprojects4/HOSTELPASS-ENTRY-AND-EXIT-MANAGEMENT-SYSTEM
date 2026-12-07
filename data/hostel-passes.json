@@ -1,0 +1,20 @@
+[
+  {
+    "id": "HP-2026-9876",
+    "studentId": "202601",
+    "studentName": "Aarav Sharma",
+    "destination": "City Library & Tech Expo",
+    "reason": "Academic Project Research",
+    "departureTime": "2026-11-02T10:00",
+    "returnTime": "2026-11-02T18:00",
+    "status": "Approved",
+    "gateStatus": "Inside",
+    "requestedAt": "Nov 1, 2026, 2:30 PM",
+    "timestamp": 1793521300000,
+    "reviewedAt": "Nov 1, 2026, 2:35 PM",
+    "reviewedBy": "Dr. R. K. Singhal (Chief Warden)",
+    "remarks": "Approved by Chief Warden. Strictly adhere to scheduled return time.",
+    "hostel": "Hostel H-1",
+    "room": "A-104"
+  }
+]

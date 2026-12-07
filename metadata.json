@@ -1,0 +1,6 @@
+{
+  "name": "Smart Hostel Gate Pass & Penalty System",
+  "description": "B.Tech first-year project: A responsive hostel gate pass management and student penalty tracking system built with vanilla HTML, CSS, and JavaScript using localStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
