@@ -5,7 +5,7 @@ Project Name: Hostel Pass: Hostel Entry & Exit Gate Pass Management System
 [🚀Click Here To Visit  Website](https://hostel-pass.cloud.run/)
 
 ## 📊Project Presentation
-[📥Download Hostel Pass PPT](./B3_ProjectHostelPass.pptx)
+[📥Download Hostel Pass PPT](./B3_ProjectHostelpass.pptx)
 
 ## 📱 Android Application
 [📥Download Hostel Pass App](./app-debug.apk)
